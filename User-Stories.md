@@ -2,8 +2,8 @@
 Card: As a player I want the computer to be better at seeking out my ships so that the game is more challenging
 
 Conversation:
-    - Give computer the ability to seek out the rest of a ship once it gets a hit
-    - Computer will behave as it already does until it gets a hit at which point it will fire 3 shots in all   directions in attempt to sink the ship it found
+* Give computer the ability to seek out the rest of a ship once it gets a hit
+* Computer will behave as it already does until it gets a hit at which point it will fire 3 shots in all   directions in attempt to sink the ship it found
      
 Confirmation:
     - Fire randomly until you hit something
