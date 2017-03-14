@@ -6,9 +6,9 @@ Conversation:
 * Computer will behave as it already does until it gets a hit at which point it will fire 3 shots in all   directions in attempt to sink the ship it found
      
 Confirmation:
-    - Fire randomly until you hit something
-    - Fire 4 more shots in each direction or until you get 4 more hits
-    - Resume shooting randomly and repeat
+* Fire randomly until you hit something
+* Fire 4 more shots in each direction or until you get 4 more hits
+* Resume shooting randomly and repeat
 
 ## Ethan
 
