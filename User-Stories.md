@@ -7,7 +7,7 @@ Conversation:
      
 Confirmation:
     - Fire randomly until you hit something
-    - Fire 4 more shots in each direction or until you get 4 more hits 
+    - Fire 4 more shots in each direction or until you get 4 more hits
     - Resume shooting randomly and repeat
 
 ## Ethan
