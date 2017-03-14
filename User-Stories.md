@@ -5,7 +5,16 @@
 
 
 ## Will
+Card: As a player, I want to be able to click on the board to fire or scan so that the game is easier to play.
 
+Conversation:
+   - Allow player to highlight a location on the enemy board by clicking on it
+   - Player then chooses whether or not to shoot or scan at the selected location
+
+Confirmation:
+   - Check that a position on the board has been selected before firing or scanning
+   - Check whether or not there has been a collision and update the corresponding cell according to the result
+   - Confirm that the AI fires at the player's board each time the player fires or scans
 
 ## Francisco
 Card: As a player I want computer ship locations to be randomized so that the game is harder.
