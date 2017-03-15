@@ -12,6 +12,18 @@ Confirmation:
 
 ## Ethan
 
+Card: As a player, I want to be able to place ships on the board by clicking on a specific location (rather than using row/column dropdowns) so that the game is easier to setup.
+
+Conversation:
+   - Only have ship selection and orientation drop downs
+   - Ship placement is previewed on the board upon mouse hover
+   - Don't preview if the placement is invalid or overlapping
+   - Possibly increment ship type index after each placement to speed up things
+
+Confirmation:
+
+   - When hovering, make sure a ship preview is not displayed when over lapping (test all combination of vertical/horizontal ships)
+   - Ship preview should go away after placement
 
 ## Will
 Card: As a player, I want to be able to click on the board to fire or scan so that the game is easier to play.
